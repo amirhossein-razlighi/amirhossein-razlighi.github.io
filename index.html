@@ -48,6 +48,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:5
 .btn{display:inline-flex;align-items:center;gap:8px;font-weight:500;font-size:.9rem;padding:9px 16px;border-radius:9px;border:1.5px solid var(--ink);color:var(--ink);background:#fff;box-shadow:2px 2px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .btn:hover{text-decoration:none;transform:translate(1px,1px);box-shadow:1px 1px 0 var(--ink)}
 .btn.primary{background:#bcd4f7}
+button.btn{font-family:inherit;line-height:1.65;cursor:pointer}
 .lab{background:var(--card);border:1.5px solid var(--ink);border-radius:14px;box-shadow:6px 6px 0 #bcd4f7;overflow:hidden}
 .lab-bar{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;border-bottom:1.5px solid var(--ink);font:500 .74rem var(--mono);color:var(--muted)}
 .lab canvas{display:block;width:100%;aspect-ratio:1/.82;background:linear-gradient(180deg,#fff,#f3f8ff)}
@@ -412,14 +413,23 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
   <h2>Contact</h2>
   <p>Email is the best way to reach me. I am glad to talk about video generation, 3D vision or collaborations. Outside research I play video games and read science fiction (<a href="https://steamcommunity.com/profiles/76561198768481543/">Steam</a>, <a href="https://www.goodreads.com/user/show/71204889">Goodreads</a>).</p>
   <div class="btns">
-    <a class="btn primary" href="mailto:arazlighi@gmail.com">arazlighi@gmail.com</a>
-    <a class="btn" href="mailto:amirhossein_naghi_razlighi@sfu.ca">SFU</a>
-    <a class="btn" href="mailto:naghirazlighi.amirhossein@ucy.ac.cy">UCY</a>
+    <button class="btn primary" type="button" data-m="122 119 122 52 119 117 124 122 127 89 115 115 123 116 123 98 120 104 122">Gmail</button>
+    <button class="btn" type="button" data-m="118 123 55 111 125 111 93 126 112 126 115 119 102 124 101 71 112 114 124 125 115 72 118 112 127 104 111 114 127 106 112 119 122">SFU</button>
+    <button class="btn" type="button" data-m="110 123 55 121 122 50 100 116 109 89 116 114 121 110 100 119 113 104 114 113 124 57 113 113 125 114 112 103 118 106 112 114 124 125 115">UCY</button>
   </div>
 </section>
 </main>
 <footer>© 2026 Amir Razlighi</footer>
 
+<script>
+// mail addresses are decoded only on click, so they never sit in the page source or DOM
+document.querySelectorAll('[data-m]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var a=b.getAttribute('data-m').split(' ').map(function(n,i){return String.fromCharCode(n^(23+i%7))}).reverse().join('');
+    window.location.href=['mail','to:'].join('')+a;
+  });
+});
+</script>
 <script>
 (function(){
   var cv=document.getElementById('flow'),ctx=cv.getContext('2d');
