@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AmirHossein Razlighi</title>
+<title>Amir Razlighi</title>
 <meta name="description" content="PhD student working on controllable video generation, 3D/4D representations and generative models. GrUVi Lab @ SFU and University of Cyprus.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,9 +83,9 @@ h2{font-size:2rem;margin-bottom:8px}
 
 /* pubs */
 .yr{font:500 .8rem var(--mono);color:var(--muted);margin:30px 0 10px;letter-spacing:.08em}
-.pub{display:grid;grid-template-columns:230px 1fr;gap:22px;padding:18px;margin:0 -18px;border-radius:14px;transition:background .15s}
+.pub{display:grid;grid-template-columns:320px 1fr;gap:22px;padding:18px;margin:0 -18px;border-radius:14px;transition:background .15s}
 .pub:hover{background:#ffffffa8}
-.thumb{width:230px;aspect-ratio:16/10;border-radius:10px;border:1.5px solid var(--ink);overflow:hidden;background:#fff}
+.thumb{width:320px;aspect-ratio:16/10;border-radius:10px;border:1.5px solid var(--ink);overflow:hidden;background:#fff}
 .thumb img,.thumb video{width:100%;height:100%;object-fit:cover;display:block}
 .venue{font:500 .74rem var(--mono);color:var(--accent);margin-bottom:5px}
 .pub h3{font-size:1.18rem;margin-bottom:5px}
@@ -154,7 +154,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#top"><i>✦</i><span>AmirHossein Razlighi</span></a>
+  <a class="brand" href="#top"><i>✦</i><span>Amir Razlighi</span></a>
   <ul class="links">
     <li><a href="#about">About</a></li><li><a href="#news">News</a></li><li><a href="#research">Research</a></li>
     <li><a href="#publications">Publications</a></li><li><a href="#opensource">Open source</a></li>
@@ -166,7 +166,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
 
 <header class="hero">
   <div>
-    <h1>AmirHossein (Amir) Razlighi</h1>
+    <h1>Amir Razlighi</h1>
     <p class="lead">I am a PhD student at the <a href="https://gruvi.cs.sfu.ca/">GrUVi Lab at Simon Fraser University</a> and the <a href="https://graphics.cs.ucy.ac.cy/people">University of Cyprus</a>, advised by <a href="https://arash-mham.github.io/">Ali Mahdavi-Amiri</a>, <a href="https://danielcohenor.com">Daniel Cohen-Or</a> and <a href="https://www.cs.ucy.ac.cy/~yiorgos/">Yiorgos Chrysanthou</a>.</p>
     <p>I work on image and video generation and editing, with a focus on control, and on using video models as world models and reasoners. I also work on 3D/4D scene representations.</p>
     <div class="btns">
@@ -190,10 +190,11 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
 <section id="about">
   <h2>About</h2>
   <div class="about">
-    <img src="images/profile.jpeg" alt="Portrait of AmirHossein Razlighi">
+    <img src="images/profile.jpeg" alt="Portrait of Amir Razlighi">
     <div>
       <p>I am a PhD student working on image and video generation and editing. I want diffusion and flow models to be controllable, and I want to understand what video models know about the world, so they can be used as world models and for reasoning.</p>
-      <p>My recent work is on joint audio-video diffusion models. <em>Soundwich</em> splits the generated audio into stems (speech, music, effects, ambience) that can be edited independently. <em>Sound Sparks Motion</em> edits motion at test time, without retraining the model.</p>
+      <p>In <em>Next Best Move</em>, visual diffusion models learn to pick moves that need lookahead, directly in image space. <em>Read My Lips</em> recovers missing or noisy speech with a lip reader, a language model and an audio-visual generator.</p>
+      <p>I also work on controlling joint audio-video diffusion models. <em>Soundwich</em> splits the generated audio into stems (speech, music, effects, ambience) that can be edited independently. <em>Sound Sparks Motion</em> edits motion at test time, without retraining the model.</p>
       <p>Earlier I worked on 3D and 4D reconstruction at ETH Zurich and INSAIT, and on robot manipulation at the University of Toronto. I did my BSc at Sharif University of Technology, and worked at Tapsi on ETA and navigation models.</p>
       <p class="elsewhere">Elsewhere: <a href="https://github.com/amirhossein-razlighi">GitHub</a> · <a href="https://scholar.google.com/citations?user=JbQgt-QAAAAJ&hl=en&oi=ao">Scholar</a> · <a href="https://linkedin.com/in/amirhossein-razlighi/">LinkedIn</a> · <a href="https://x.com/amir_razlighi">X</a> · <a href="https://medium.com/@arazlighi">Medium</a></p>
     </div>
@@ -203,6 +204,8 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
 <section id="news">
   <h2>News</h2>
   <ul class="news">
+    <li><time>Nov 2026</time><span><span class="tag">paper</span><a href="https://arxiv.org/abs/2611.33117">Read My Lips</a> is on arXiv and under review at CVPR 2027.</span></li>
+    <li><time>Nov 2026</time><span><span class="tag">paper</span><a href="https://arxiv.org/abs/2611.30879">Next Best Move</a> is on arXiv and under review at CVPR 2027.</span></li>
     <li><time>Oct 2026</time><span><span class="tag">paper</span><a href="https://arxiv.org/abs/2610.00691">Soundwich</a> is on arXiv: video generation with layered, controllable audio.</span></li>
     <li><time>2026</time><span><span class="tag">open source</span>Selected for Anthropic's <b>Claude for Open Source</b> program.</span></li>
     <li><time>Jul 2026</time><span><span class="tag">role</span>Joined CYENS Centre of Excellence as a part-time Research Scientist.</span></li>
@@ -218,13 +221,13 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
       <svg viewBox="0 0 200 78" aria-hidden="true"><g fill="none" stroke="#14213d" stroke-width="1.6"><rect x="8" y="14" width="52" height="50" rx="6" fill="#fff"/><rect x="74" y="14" width="52" height="50" rx="6" fill="#fff"/><rect x="140" y="14" width="52" height="50" rx="6" fill="#e4eefc"/><path d="M60 39h14M126 39h14" stroke-dasharray="3 3"/></g><path d="M18 52q10-22 20-4t14-18" stroke="#2f5fd0" stroke-width="2.4" fill="none"/><path d="M84 52q10-22 20-4t14-18" stroke="#2f5fd0" stroke-width="2.4" fill="none"/><path d="M150 52q10-22 20-4t14-18" stroke="#5bb6e8" stroke-width="2.4" fill="none"/></svg>
       <h3>Control in image and video generation and editing</h3>
       <p>Precise control over image, video and audio-video diffusion models without retraining them: tuning the conditioning at test time, and splitting what a model generates into parts that can be edited separately.</p>
-      <div class="papers">Soundwich · Sound Sparks Motion</div>
+      <div class="papers">Soundwich · Sound Sparks Motion · Read My Lips</div>
     </article>
     <article class="theme">
       <svg viewBox="0 0 200 78" aria-hidden="true"><g fill="none" stroke="#14213d" stroke-width="1.6"><circle cx="100" cy="40" r="26" fill="#fff"/><ellipse cx="100" cy="40" rx="26" ry="9"/><ellipse cx="100" cy="40" rx="9" ry="26"/></g><g fill="#2f5fd0"><circle cx="30" cy="22" r="4"/><circle cx="170" cy="58" r="4" fill="#5bb6e8"/><circle cx="26" cy="58" r="3"/><circle cx="174" cy="20" r="3"/></g><path d="M34 24q30 6 42 14M166 56q-30-6-42-14" stroke="#2f5fd0" stroke-dasharray="3 3" fill="none"/></svg>
       <h3>Video models as world models and reasoners</h3>
       <p>Video diffusion models appear to learn physics, geometry and cause and effect. I want to understand how to use them as simulators of the world, and as models that can reason.</p>
-      <div class="papers">Ongoing</div>
+      <div class="papers">Next Best Move</div>
     </article>
     <article class="theme">
       <svg viewBox="0 0 200 78" aria-hidden="true"><g fill="#2f5fd0" fill-opacity=".55"><circle cx="40" cy="44" r="14"/><circle cx="70" cy="30" r="10" fill="#5bb6e8"/><circle cx="96" cy="48" r="16"/><circle cx="130" cy="34" r="12" fill="#5bb6e8"/><circle cx="158" cy="48" r="9"/><circle cx="104" cy="22" r="6"/></g><g fill="none" stroke="#14213d" stroke-width="1.4"><ellipse cx="40" cy="44" rx="14" ry="14"/><ellipse cx="96" cy="48" rx="16" ry="16"/><ellipse cx="130" cy="34" rx="12" ry="12"/></g></svg>
@@ -242,11 +245,33 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
   <div class="yr">2026</div>
 
   <article class="pub">
+    <div class="thumb"><video src="images/read_my_lips.mp4" poster="images/read_my_lips.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A film scene with two voices at once; Read My Lips recovers the line as captions beside a close-up of the lips"></video></div>
+    <div>
+      <div class="venue">arXiv preprint · under review at CVPR 2027</div>
+      <h3>Read My Lips: Context-aware Lip Reading Using Language and Audio-Visual Models</h3>
+      <div class="auth"><b>Amir Razlighi</b>, Zhuo Ning, Naomi Ken Korem, Nisarg Patel, Yiorgos Chrysanthou, Daniel Cohen-Or, Ali Mahdavi Amiri</div>
+      <p class="abs">A lip reader, a language model and an audio-visual generator work together to recover speech when audio is missing or corrupted. The reconstruction stays synchronized with the lips and keeps the speaker's identity.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2611.33117">arXiv</a><a href="https://amirhossein-razlighi.github.io/read_my_lips/">Project page</a><a href="https://github.com/amirhossein-razlighi/read_my_lips">Code</a></div>
+    </div>
+  </article>
+
+  <article class="pub">
+    <div class="thumb"><video src="images/next_best_move.mp4" poster="images/next_best_move.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A queen sacrifice leading to checkmate, played move by move on a 3D chessboard"></video></div>
+    <div>
+      <div class="venue">arXiv preprint · under review at CVPR 2027</div>
+      <h3>Learning the Next Best Move with Visual Diffusion Models</h3>
+      <div class="auth"><b>Amir Razlighi</b>, Ali Mahdavi Amiri, Yiorgos Chrysanthou, Andrey Voynov, Daniel Cohen-Or</div>
+      <p class="abs">Simple fine-tuning on state and next-best-move image pairs lets visual diffusion models choose actions whose value depends on consequences several steps ahead, with no search at inference. Shown on chess and pathfinding, with extensions to Connect Four, Go and billiards.</p>
+      <div class="plinks"><a href="https://arxiv.org/abs/2611.30879">arXiv</a><a href="https://amirhossein-razlighi.github.io/next_best_move/">Project page</a><a href="https://github.com/amirhossein-razlighi/next_best_move">Code</a><a href="https://huggingface.co/AmirHossein-razlighi/next-best-move">Models</a><a href="https://huggingface.co/datasets/AmirHossein-razlighi/next-best-move">Data</a></div>
+    </div>
+  </article>
+
+  <article class="pub">
     <div class="thumb"><img src="images/soundwich.gif" alt="Soundwich teaser" loading="lazy"></div>
     <div>
       <div class="venue">arXiv preprint, 2026</div>
       <h3>Soundwich: Video Generation with Layered and Controllable Audio</h3>
-      <div class="auth">Zhuo Ning, <b>AmirHossein Naghi Razlighi</b>, Sagi Polaczek, Daniel Cohen-Or, Ali Mahdavi-Amiri</div>
+      <div class="auth">Zhuo Ning, <b>Amir Razlighi</b>, Sagi Polaczek, Daniel Cohen-Or, Ali Mahdavi-Amiri</div>
       <p class="abs">Decomposes the audio of joint audio-video generative models into independently controllable stems (speech, music, sound effects and ambience) tied together by a shared scene representation. Each stem can be adjusted, muted, replaced or remixed while staying in sync with the video.</p>
       <div class="plinks"><a href="https://arxiv.org/abs/2610.00691">arXiv</a><a href="https://soundwich.avdemo.workers.dev">Project page</a><a href="https://github.com/CodyNing/Soundwich">Code</a></div>
     </div>
@@ -257,7 +282,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
     <div>
       <div class="venue">arXiv preprint · under review at ICLR 2027</div>
       <h3>Sound Sparks Motion: Audio and Text Tuning for Video Editing</h3>
-      <div class="auth"><b>AmirHossein Naghi Razlighi</b>, Aryan Mikaeili, Ali Mahdavi-Amiri, Daniel Cohen-Or, Yiorgos Chrysanthou</div>
+      <div class="auth"><b>Amir Razlighi</b>, Aryan Mikaeili, Ali Mahdavi-Amiri, Daniel Cohen-Or, Yiorgos Chrysanthou</div>
       <p class="abs">A test-time tuning framework for motion-focused video editing inside audio-visual generative models. Instead of retraining, we tune two lightweight variables, an audio latent and a text-conditioning residual, guided by vision-language model feedback. The learned controls transfer across videos.</p>
       <div class="plinks"><a href="https://arxiv.org/abs/2605.15307">arXiv</a><a href="https://amirhossein-razlighi.github.io/Sound_Sparks_Motion/">Project page</a><a href="https://github.com/amirhossein-razlighi/Sound_Sparks_Motion">Code</a></div>
     </div>
@@ -270,7 +295,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
     <div>
       <div class="venue">Preprint, 2025</div>
       <h3>Confident Splatting: Confidence-Based Compression of 3D Gaussian Splatting via Learnable Beta Distributions</h3>
-      <div class="auth"><b>AmirHossein Naghi Razlighi</b>, Elaheh Badali Golezani, Shohreh Kasaei</div>
+      <div class="auth"><b>Amir Razlighi</b>, Elaheh Badali Golezani, Shohreh Kasaei</div>
       <p class="abs">Lossy 3DGS compression with learnable Beta-distribution confidence scores. Low-confidence splats are pruned while visual fidelity is preserved. The method is architecture-agnostic and introduces average confidence as a scene-quality metric.</p>
       <div class="plinks"><a href="https://arxiv.org/abs/2506.22973">arXiv</a><a href="https://amirhossein-razlighi.github.io/Confident-Splatting/">Project page</a><a href="https://github.com/amirhossein-razlighi/Confident-Splatting">Code</a></div>
     </div>
@@ -283,7 +308,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
     <div>
       <div class="venue">Preprint, 2024</div>
       <h3>N4DE: Neural 4D Evolution under Large Topological Changes from 2D Images</h3>
-      <div class="auth"><b>AmirHossein Naghi Razlighi</b>, Tiago Novello, Asen Nachkov, Thomas Probst, Danda Paudel</div>
+      <div class="auth"><b>Amir Razlighi</b>, Tiago Novello, Asen Nachkov, Thomas Probst, Danda Paudel</div>
       <p class="abs">A new architecture and temporal-consistency technique for 4D reconstruction under large topological changes, with a Gaussian Splatting rendering scheme and a geometry-appearance disentanglement learned directly from RGB images.</p>
       <div class="plinks"><a href="https://arxiv.org/abs/2411.15018">arXiv</a><a href="https://github.com/amirhossein-razlighi/N4DE">Code</a></div>
     </div>
@@ -294,7 +319,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
     <div>
       <div class="venue">Preprint, 2023</div>
       <h3>MARS: Multi-task Action Prediction for Robot Manipulation based on Scene Representation</h3>
-      <div class="auth">Haoping Xu, Richard Hanxu*, <b>AmirHossein Naghi Razlighi</b>*, Alan Aspuru-Guzik, Florian Shkurti, Animesh Garg</div>
+      <div class="auth">Haoping Xu, Richard Hanxu*, <b>Amir Razlighi</b>*, Alan Aspuru-Guzik, Florian Shkurti, Animesh Garg</div>
       <p class="abs">Uses Scene Representation Transformers to render novel views from RGB observations, then predicts end-effector poses and gripper states from language-conditioned keyframe demonstrations.</p>
       <div class="plinks"><a href="https://drive.google.com/file/d/1iwb_fIVS-qDN-Yuk36_N90kwPsT0BQ0c/view?usp=sharing">PDF</a><a href="https://drive.google.com/file/d/1yStpz7G80C9o6FQSZRtEnb3uTlebOcAw/view">Demo 1</a><a href="https://drive.google.com/file/d/1RuYqlEcZZbp6dFv8hWG4hkVBQoawwqaw/view">Demo 2</a></div>
     </div>
@@ -393,7 +418,7 @@ footer{padding:28px 0 44px;text-align:center;font-size:.8rem;color:var(--muted)}
   </div>
 </section>
 </main>
-<footer>© 2026 AmirHossein Razlighi</footer>
+<footer>© 2026 Amir Razlighi</footer>
 
 <script>
 (function(){
