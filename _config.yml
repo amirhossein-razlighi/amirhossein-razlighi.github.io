@@ -1,0 +1,25 @@
+# Jekyll builds the blog on GitHub Pages. index.html has no front matter, so it is copied as is.
+title: Amir Razlighi
+description: Notes by Amir Razlighi on image and video generation, video models and 3D.
+url: https://amirhossein-razlighi.github.io
+author:
+  name: Amir Razlighi
+
+markdown: kramdown
+kramdown:
+  input: GFM
+highlighter: rouge
+future: true # show a post even if its date is ahead of the build server's clock
+
+plugins:
+  - jekyll-feed
+feed:
+  path: blog/feed.xml
+
+defaults:
+  - scope:
+      path: ""
+      type: posts # includes drafts
+    values:
+      layout: post
+      permalink: /blog/:title/
